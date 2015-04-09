@@ -9,5 +9,5 @@
 ## 最初からあるファイル
 * MonoBrickFirmware.dll
 
-# 関連するissue
-#12
+# 関連するissue 
+12
