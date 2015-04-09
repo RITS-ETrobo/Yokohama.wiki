@@ -24,5 +24,5 @@
 > src  
 +-[solution for EV3]  
 +-[solution for remote]  
-obj  
+bin  
 doc
