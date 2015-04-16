@@ -41,7 +41,8 @@ end2 = DateTime.Now;
 LcdConsole.WriteLine ("1: {0}.{1}", (end1 - start1).Seconds, (end1 - start1).Milliseconds);
 LcdConsole.WriteLine ("2: {0}.{1}", (end2 - start2).Seconds, (end2 - start2).Milliseconds);
 ```
+
 ## 結果
-C: 21.486 sec
-C#:27.438 sec
+C: 21.486 sec<br>
+C#:27.438 sec<br>
 ちょっとだけ速い。
