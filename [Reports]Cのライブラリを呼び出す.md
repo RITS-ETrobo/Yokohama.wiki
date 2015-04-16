@@ -17,3 +17,31 @@ C#のコードの動作はあまり早くないので、ロボットからCやC+
 * プログラムを動作させてみる。
   * ```DllNotFoundException```が発生した。<br>[原因解析方法](http://www.mono-project.com/docs/advanced/pinvoke/dllnotfoundexception/)から、```Invalid ELF header```が出ているため、Linux用のsoファイルでないと判定され、結果的に「Dllファイルが見つからない」ということになっている模様。
 * Linux環境でロボット用のライブラリを作成する必要があるようである。
+
+# CとC#の速度比較
+libmという共有オブジェクトがMathライブラリであるらしい。これとC#の速度比較をしてみた。
+``` C#
+DateTime start1 = DateTime.Now;
+DateTime end1 = DateTime.Now;
+DateTime start2 = DateTime.Now;
+DateTime end2 = DateTime.Now;
+
+start1 = DateTime.Now;
+for (int i = 0; i < 1000000; i++) {
+	double y = sqrt (2.5);
+}
+end1 = DateTime.Now;
+
+start2 = DateTime.Now;
+for (int i = 0; i < 1000000; i++) {
+	double z = System.Math.Sqrt (2.5);
+}
+end2 = DateTime.Now;
+
+LcdConsole.WriteLine ("1: {0}.{1}", (end1 - start1).Seconds, (end1 - start1).Milliseconds);
+LcdConsole.WriteLine ("2: {0}.{1}", (end2 - start2).Seconds, (end2 - start2).Milliseconds);
+```
+## 結果
+C: 21.486 sec
+C#:27.438 sec
+ちょっとだけ速い。
