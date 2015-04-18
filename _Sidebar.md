@@ -16,7 +16,7 @@
     1. [競技規約](../../Common/wiki/%5B参考資料%5D競技規約)
 1. 基礎編
  1. EV3
-    1. 調査結果
+    1. 調査報告(調査内容は、[全項目](../issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AEV3+label%3Asurvey)、[実施中](../issues?q=is%3Aissue+label%3AEV3+label%3Asurvey+is%3Aopen)、[完了](../issues?q=is%3Aissue+label%3AEV3+label%3Asurvey+is%3Aclosed)を参照する事)
         1. [実行に必要なファイル](%5BReports%5D実行に必要なファイル)
         1. [倒立二輪振子](倒立二輪振子)
         1. [Cのライブラリを呼び出す](%5BReports%5DCのライブラリを呼び出す)
