@@ -9,7 +9,7 @@
 |username|参加|不参加|
 |--------|-------------|-----|
 |[@masjinno](https://github.com/masjinno)| | |
-|[@masanori1102](https://github.com/masanori1102)| | |
+|[@masanori1102](https://github.com/masanori1102)|遅れてます| |
 |[@naoki-tomita](https://github.com/naoki-tomita)| | |
 |[@fu-min](https://github.com/fu-min)| | |
 |[@Geroshabu](https://github.com/Geroshabu)| | |
