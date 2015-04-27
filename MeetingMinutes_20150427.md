@@ -6,7 +6,15 @@
 新横浜事業所 13F-S 会議室A
 
 ## 参加者
-@masjinno, @masanori1102, @naoki-tomita, fu-min, @Geroshabu, @mizutayo
+|username|参加|不参加|
+|--------|-------------|-----|
+|[@masjinno](https://github.com/masjinno)| | |
+|[@masanori1102](https://github.com/masanori1102)| | |
+|[@naoki-tomita](https://github.com/naoki-tomita)| | |
+|[@fu-min](https://github.com/fu-min)| | |
+|[@Geroshabu](https://github.com/Geroshabu)| | |
+|[@mizutayo](https://github.com/mizutayo)| | |
+
 
 ## 議題
 1. 顔合わせ
