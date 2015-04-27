@@ -14,6 +14,7 @@
         1. [わたしたちのルール](%5Bルール%5DGitHub運用)
  1. ETロボコン
     1. [競技規約](../../Common/wiki/%5B参考資料%5D競技規約)
+ 1. [議事録](MeetingMinutes)
 1. 基礎編
  1. EV3
     1. 調査報告(調査内容は、[All](../issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AEV3+label%3Asurvey) / [Open](../issues?q=is%3Aissue+label%3AEV3+label%3Asurvey+is%3Aopen) / [Closed](../issues?q=is%3Aissue+label%3AEV3+label%3Asurvey+is%3Aclosed)を参照する事)
