@@ -6,14 +6,14 @@
 新横浜事業所 13F-S 会議室A
 
 ## 参加者
-|username|参加|不参加|
-|--------|-------------|-----|
-|[@masjinno](https://github.com/masjinno)| | |
-|[@masanori1102](https://github.com/masanori1102)|遅れてます| |
-|[@naoki-tomita](https://github.com/naoki-tomita)| | |
-|[@fu-min](https://github.com/fu-min)| | |
-|[@Geroshabu](https://github.com/Geroshabu)| | |
-|[@mizutayo](https://github.com/mizutayo)| | |
+|username|参加状況|
+|--------|-------------|
+|[@masjinno](https://github.com/masjinno)|参加| |
+|[@masanori1102](https://github.com/masanori1102)|参加| |
+|[@naoki-tomita](https://github.com/naoki-tomita)|参加| |
+|[@fu-min](https://github.com/fu-min)|参加| |
+|[@Geroshabu](https://github.com/Geroshabu)|参加| |
+|[@mizutayo](https://github.com/mizutayo)|参加| |
 
 ## 議題
 1. 顔合わせ
@@ -27,33 +27,40 @@
 
 # 議事録
 ## 1. 顔合わせ
+した。よろしくお願いします。
 
 ## 2. ユーザーストーリーに関連した打合せ
-* 「2週間ではなく3週間」や体制作りができていないなどなので、今はゆるくやっていく。
-* ユーザーストーリーは「こういうことを実現させたい」ということを考えて設定すればよい
+* 「現在の1回のイテレーションの期間は2週間だが、進捗に対して妥当性が明らかではない」状態である。また、体制作りができていないなどなので、今はイテレーションごとに必ず達成するタスクを除き、ゆるくやっていく。
+* 「こういうことを実現させたい」ということをユーザーストーリーに記載する。
 
 ## 3. 進捗確認
 ### イテレーションについて
-Issueを開いて、右のMilestonesの設定ボタンから「イテレーション1から外す」ということができる
+Issueを開いて、右のMilestoneの設定ボタンから「対象のMilestoneを変更する。または、設定されているMilestone(イテレーション)を外す」事ができる
 
-### #45 走行を確認する
-PullRequestを、走るのを確認できたらマージしてCloseする
+### [#45](../issues/45) 走行を確認する
+[プルリクエスト Feature/36](../pull/62)で、走るのを確認できたら、以下を確認する。
+* [プルリクエスト Feature/36](../pull/62)
+ * ブランチFeature/36をマージする。
+ * ブランチFeature/36を削除する。
+* [#45](../issues/45)
+ * Closeする
 
-### 進捗は？
-PullRequestに応じて欲しい(大西)  
-「今こんな感じ」というトレース具合を共有したい。  
+### 進捗は?
+* プルリクエストに応じて欲しい(大西)  
+* 「今こんな感じ」というトレース具合を共有したい。  
+
 #### トレースについて
-BalancerクラスのControlメソッド  
-どの引数がどういう役割なのか？  
+* BalancerクラスのControlメソッド  
+  * どの引数がどういう役割なのか？  
 →Balancer開発者の解説書 http://lejos-osek.sourceforge.net/jp/NXTway_GS_C_API.pdf  
-「安定した走行」のIssueに続いて実施したいIssueを記載する。
-フラフラするのは、個体差も関係あり？
-倒れなくて速く走るパラメーターもあるはず。
-Balancerの持っている定数値は、現在constの値。
-分担するべき
-* 突き詰める人
-* ログ出す人
- etc...  
+* 「安定した走行」のIssueに続いて実施したいIssueを記載する。
+* フラフラするのは、個体差も関係あり？
+* 倒れなくて速く走るパラメーターもあるはず。
+* Balancerの持っている定数値は、現在constの値。
+* 分担するべき
+  * 突き詰める人
+  * ログ出す人
+  * etc...  
 
 パラメータは定数として定義すること。
 
