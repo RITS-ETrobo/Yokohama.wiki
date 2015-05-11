@@ -20,6 +20,7 @@
     1. 調査報告(調査内容は、[All](../issues?utf8=%E2%9C%93&q=is%3Aissue+label%3AEV3+label%3Asurvey) / [Open](../issues?q=is%3Aissue+label%3AEV3+label%3Asurvey+is%3Aopen) / [Closed](../issues?q=is%3Aissue+label%3AEV3+label%3Asurvey+is%3Aclosed)を参照する事)
         1. [実行に必要なファイル](%5BReports%5D実行に必要なファイル)
         1. [倒立二輪振子](倒立二輪振子)
+            1. [安定した倒立を実現する](バランスパラメータの決定)
         1. [Cのライブラリを呼び出す](%5BReports%5DCのライブラリを呼び出す)
     1. 参考資料
         1. [アクセス方法](../../Common/wiki/%5B参考資料%5DEV3へのアクセス)
