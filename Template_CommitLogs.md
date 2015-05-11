@@ -7,7 +7,10 @@
 |行数|記載項目|記載例|
 |----|-------|---------|
 |1|関連するIssueと変更概要|`refs #xxx Modified yyyy.`|
-|2|変更詳細1|`1. Modified aaaa.`|
-|3|変更詳細2|`2. Added bbbb.`|
-|...| | |
-|ccc|変更詳細ccc|`cccc. Removed dddd.`|
+|2|空| |
+|3～|変更詳細|Modified aaaa.|
+
+「1つの変更で、1コミット」とする
+
+# 関連するIssue
+[#73](../issues/73)
