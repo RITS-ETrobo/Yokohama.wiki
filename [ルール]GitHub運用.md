@@ -20,10 +20,10 @@ git-flowの詳細な説明は、以下のドキュメントを参照する事
 * [Gitブランチを使いこなすgit-flow／GitHub Flow入門（3）：図とコマンドで分かる！ git-flowによる開発の流れと使い方 (1/2) - ＠IT](http://www.atmarkit.co.jp/ait/articles/1311/18/news017_2.html)
 
 ## 運用ルール
-資料([Git.asta](../Git.asta) / [develop.png](../develop.png) / [pullrequests.png](../pullrequests.png) / [merge_to_develop.png](../merge_to_develop.png))を参照する事
+資料([Git.asta](../wiki/Git.asta) / [develop.png](../wiki/develop.png) / [pullrequests.png](../wiki/pullrequests.png) / [merge_to_develop.png](../wiki/merge_to_develop.png))を参照する事
 
 ## コミットメッセージの書き方
-[[テンプレート]コミットログ](../Template_CommitLogs)参照
+[[テンプレート]コミットログ](../wiki/Template_CommitLogs)参照
 
 # プロジェクト
 以下のように、ソースコードを置く
