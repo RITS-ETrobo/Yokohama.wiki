@@ -20,7 +20,16 @@ git-flowの詳細な説明は、以下のドキュメントを参照する事
 * [Gitブランチを使いこなすgit-flow／GitHub Flow入門（3）：図とコマンドで分かる！ git-flowによる開発の流れと使い方 (1/2) - ＠IT](http://www.atmarkit.co.jp/ait/articles/1311/18/news017_2.html)
 
 ## 運用ルール
+### 基本
 資料([Git.asta](../wiki/Git.asta) / [develop.png](../wiki/develop.png) / [pullrequests.png](../wiki/pullrequests.png) / [merge_to_develop.png](../wiki/merge_to_develop.png))を参照する事
+
+### コンフリクト発生時
+コンフリクトが発生した時は、次のどちらかの方法でコンフリクトを解消させる。
+
+1. 最新のdevelopブランチ「を」コンフリクトが発生しているIssueブランチ「に」マージし、コンフリクトを手動で解消する
+1. 最新のdevelopブランチを基にしたIssueブランチを作り、コンフリクトが発生するIssueブランチにおこなった変更の内、必要な変更を適用する。この時、作成するIssueブランチは、コンフリクトが発生するIssueブランチとは名前を変える必要がある。また、コンフリクトを解消したブランチをreleaseブランチにマージした後は、コンフリクト解消用のブランチとコンフリクトの発生するブランチの両方を削除する事
+ * コンフリクト解消用の新しいブランチ : feature/0123_manage_conflicts
+ * コンフリクトの発生する元のブランチ : feature/0123
 
 ## コミットメッセージの書き方
 [[テンプレート]コミットログ](../wiki/Template_CommitLogs)参照
