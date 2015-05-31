@@ -7,3 +7,4 @@
 
 # for Xamarin Studio
 * [C# 6.0](http://www.buildinsider.net/small/csharplang/0600)で正しく動作しない場合がある
+ * [#113 public class ProtocolProcessor](../pull/113/files#diff-89e43ea31159447a6a6a43ac195e9ed3R80)
