@@ -1,6 +1,6 @@
 # 目的
 
-#96で、@masjinno さんが[走行体を傾けたときのカラーセンサー値を調べた](#96#issuecomment-135767290)事を情報共有する
+[#96](../issues/96)で、@masjinno さんが[走行体を傾けたときのカラーセンサー値を調べた](../issues/96#issuecomment-135767290)事を情報共有する
 
 # やった事
 走行体を傾けたときのカラーセンサー値を調べた
@@ -10,7 +10,7 @@
 
 # 結果
 ## グラフ
-![調査結果 : しっぽの角度ごとのカラーセンサーの値](./Report_ColorSensor_by_angle.png)
+![調査結果 : しっぽの角度ごとのカラーセンサーの値](Report_ColorSensor_by_angle.png)
 
 ## データ
 [調査結果 : しっぽの角度ごとのカラーセンサーの値](Report_ColorSensor_by_angle.xlsx)
