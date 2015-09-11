@@ -5,12 +5,11 @@
 
 # 経路制御の種類
 
-[車輪移動ロボット](http://www.mech.tohoku-gakuin.ac.jp/rde/contents/course/robotics/wheelrobot.html)のHPを参考にすると、自己位置推定を利用する経路制御は「1．仮想的なラインに追従」と「仮想的なターゲットに追従」の2つがあげられている。
+[車輪移動ロボット](http://www.mech.tohoku-gakuin.ac.jp/rde/contents/course/robotics/wheelrobot.html)のHPを参考にすると、自己位置推定を利用する経路制御は下記2つがあげられている。
 
 1. 仮想的なラインに追従
-
-
-
-
 2. 仮想的なターゲットに追従
 
+## 1. 仮想的なラインに追従
+
+![](C:\Users\z00s000776\Desktop\thumbFH_linetrace1.eps.gif)
