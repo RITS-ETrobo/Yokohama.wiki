@@ -11,5 +11,3 @@
 2. 仮想的なターゲットに追従
 
 ## 1. 仮想的なラインに追従
-
-![](C:\Users\z00s000776\Desktop\thumbFH_linetrace1.eps.gif)
