@@ -8,9 +8,10 @@ EV3での動作確認を定時後に実施する
 
 ## 拠点間の連絡
 ### 会社内
-SameTimeの音声チャット
-
-### 会社外
+* SameTimeの音声チャット
+* UCS
 * メール
+
+### どこでも
 * GitHubのIssue
-* Skype
+* HipChat
