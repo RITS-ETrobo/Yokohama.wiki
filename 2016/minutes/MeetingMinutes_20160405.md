@@ -10,3 +10,5 @@
 
 ## アクションアイテム
 
+## HipChat
+https://rits-etrobo.hipchat.com/chat/room/2610397
