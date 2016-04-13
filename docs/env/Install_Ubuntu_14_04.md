@@ -1,4 +1,4 @@
-# Ubuntu Server 14.04 LTSインストール手順
+# Ubuntu Server 14.04 LTSインストール & 開発環境構築手順
 ## 目的
 「ビルド環境として、Ubuntu Serverを利用する」為に、開発者がUbuntuをインストール出来るようにする
 
@@ -13,37 +13,44 @@
 * [Ubuntu Server 14.04.4 LTS](http://www.ubuntu.com/download/server)(以降、Ubuntuと記載する)
 
 ## 手順
+### 1. Ubuntuのインストール
 1. VirtualBoxをインストールする
 1. VirtualBoxを起動する
 1. [新規]を押下する
- 1. 以下を入力し、[次へ]を押下する
-  * 名前 : (任意)
-  * タイプ : Linux
-  * バージョン : Ubuntu (64-bit)
- 1. 以下を入力し、[次へ]を押下する
-  * メモリーサイズ : 1024MB以上
- 1. 以下を入力し、[次へ]を押下する
-  * ハードディスク : 仮想ハードディスクを作成する
- 1. 以下を入力し、[次へ]を押下する
-  * ハードディスクのファイルタイプ : VDI(VirtualBox Disk Image)
- 1. 以下を入力し、[次へ]を押下する
-  * 物理ハードディスクにあるストレージ : 可変サイズ
- 1. 以下を入力し、[作成]を押下する
-  * 仮想ハードディスクのサイズ : 30GB以上
+  1. 以下を入力し、[次へ]を押下する
+    * 名前 : (任意)
+    * タイプ : Linux
+    * バージョン : Ubuntu (64-bit)
+  1. 以下を入力し、[次へ]を押下する
+    * メモリーサイズ : 1024MB以上
+  1. 以下を入力し、[次へ]を押下する
+    * ハードディスク : 仮想ハードディスクを作成する
+  1. 以下を入力し、[次へ]を押下する
+    * ハードディスクのファイルタイプ : VDI(VirtualBox Disk Image)
+  1. 以下を入力し、[次へ]を押下する
+    * 物理ハードディスクにあるストレージ : 可変サイズ
+  1. 以下を入力し、[作成]を押下する
+    * 仮想ハードディスクのサイズ : 30GB以上
 1. 3で作成した仮想マシンを選択し、[設定]を押下し、以下の設定を変更する。変更が終わったら、[OK]を押下する
- * 一般-高度
-  * クリップボードの共有 : 双方向
-  * ドラッグ&ドロップ : 双方向
- * ディスプレイ-スクリーン
+  * 一般-高度
+    * クリップボードの共有 : 双方向
+    * ドラッグ&ドロップ : 双方向
+  * ディスプレイ-スクリーン
   * ビデオメモリー : 128MB
- * ストレージ : 光学ドライブにUbuntuのISOファイルを指定する
+  * ストレージ : 光学ドライブにUbuntuのISOファイルを指定する
 1. 4で設定を変更した仮想マシンを選択し、[起動]を押下し、[Ubuntu Serverをインストール]を選択する
 1. インストールが完了したら、仮想マシンを[起動]する。
-1. apt-getコマンドをProxy経由で使用できるように設定を変更する。
- * 参考資料 : [apt-getコマンドをProxy経由で使用する - hogehoge foobar Blog Style5](http://d.hatena.ne.jp/mrgoofy33/20100726/1280154695)
+1. apt-getコマンドをProxy経由で使用できるように設定を変更する
+  * 参考資料 : [apt-getコマンドをProxy経由で使用する - hogehoge foobar Blog Style5](http://d.hatena.ne.jp/mrgoofy33/20100726/1280154695)
 1. wgetをProxy経由で使用できるように設定を変更する。
- * 参考資料 : [[Linux] wgetをプロキシ経由で実行する方法 - Qiita](http://qiita.com/nutti/items/4ed09d3d61ccad49069b)
+  * 参考資料 : [[Linux] wgetをプロキシ経由で実行する方法 - Qiita](http://qiita.com/nutti/items/4ed09d3d61ccad49069b)
 1. Ubuntu Server にデスクトップ環境をインストールする。
- * 参考資料 : [Ubuntu Server にデスクトップ環境をインストール : すぐに忘れちゃうので覚書](http://blog.livedoor.jp/suguniwasurechau/archives/31856172.html)
+  * 参考資料 : [Ubuntu Server にデスクトップ環境をインストール : すぐに忘れちゃうので覚書](http://blog.livedoor.jp/suguniwasurechau/archives/31856172.html)
 1. Guest Additionsをインストールする
- * 参考資料 : [VirtualBox にインストールした Ubuntu の画面サイズ（解像度）を640×480以外に変更する方法 | mogi2fruitsどっとねっと](http://mogi2fruits.net/blog/os-software/windows/2389/)
+  * 参考資料 : [VirtualBox にインストールした Ubuntu の画面サイズ（解像度）を640×480以外に変更する方法 | mogi2fruitsどっとねっと](http://mogi2fruits.net/blog/os-software/windows/2389/)
+
+### 2. 開発環境構築
+1. Gitをインストールする
+  * 参考資料 : [[手順書]Ubuntu Server 14.04 LTSへのGit 2.7.4のインストール - Qiita](http://qiita.com/masanori1102/items/4d43d4a0c7211c3061ac)
+1. 開発環境をインストールする
+  * 参考資料 : [ETロボコン　EV3開発環境構築ガイド](/ETrobocon/etroboEV3/wiki/)
