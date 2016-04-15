@@ -5,8 +5,8 @@
 |[Issues](../milestones/Iteration2(2016))|Date|曜日|[@takase-etrobo](/takase-etrobo)|[@masaYajima](/masaYajima)|[@masjinno](/masjinno)|[@masanori1102](/masanori1102)|
 |-----|-----:|:-----:|-----:|-----:|-----:|-----:|
 | |2016/4/15|金| | | | |
-| |2016/4/16|土| |0(試験前日)| | |
-| |2016/4/17|日| |0(資格試験)| | |
+| |2016/4/16|土|0|0|0| |
+|[平成28年度春季情報処理技術者試験](https://www.jitec.ipa.go.jp/1_02annai/h28haru_exam.html)|2016/4/17|日|0|0|0| |
 | |2016/4/18|月| | | | |
 | |2016/4/19|火| | | | |
 | |2016/4/20|水| | | | |
