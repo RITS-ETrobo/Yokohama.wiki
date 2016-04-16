@@ -52,9 +52,9 @@
 ### 2. 開発環境構築
 1. Gitをインストールする
   * 参考資料 : [[手順書]Ubuntu Server 14.04 LTSへのGit 2.7.4のインストール - Qiita](http://qiita.com/masanori1102/items/4d43d4a0c7211c3061ac)
-1. リポジトリをcloneする
-  * `git clone https://github.com/RITS-ETrobo/Yokohama.git`
 1. 開発環境を構築する
   * 参考資料
-    * (Linuxでの環境構築方法（Ubuntu Linux）](http://dev.toppers.jp/trac_user/ev3pf/wiki/DevEnvLinux)
+    * [Linuxでの環境構築方法（Ubuntu Linux）](http://dev.toppers.jp/trac_user/ev3pf/wiki/DevEnvLinux)
     * [ETロボコン　EV3開発環境構築ガイド](/ETrobocon/etroboEV3/wiki/)
+1. リポジトリをcloneする
+  * `git clone https://github.com/RITS-ETrobo/Yokohama.git`
