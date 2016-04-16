@@ -52,9 +52,13 @@
 ### 2. 開発環境構築
 1. Gitをインストールする
   * 参考資料 : [[手順書]Ubuntu Server 14.04 LTSへのGit 2.7.4のインストール - Qiita](http://qiita.com/masanori1102/items/4d43d4a0c7211c3061ac)
+1. リポジトリをcloneする
+  * `git clone https://github.com/RITS-ETrobo/Yokohama.git`
 1. 開発環境を構築する
   * 参考資料
     * [Linuxでの環境構築方法（Ubuntu Linux）](http://dev.toppers.jp/trac_user/ev3pf/wiki/DevEnvLinux)
+      * 訂正箇所
+        * 訂正前 : `$ sudo apt-get install gcc-arm-none-eabi=4.9.3.2015q1-0trusty13 u-boot-tools libboost1.55-all-dev`
+        * 訂正後 : `$ sudo apt-get install gcc-arm-none-eabi=4.9.3.2015q3-1trusty1 u-boot-tools libboost1.55-all-dev`
+        * 背景 : https://answers.launchpad.net/gcc-arm-embedded/+question/279671
     * [ETロボコン　EV3開発環境構築ガイド](/ETrobocon/etroboEV3/wiki/)
-1. リポジトリをcloneする
-  * `git clone https://github.com/RITS-ETrobo/Yokohama.git`
