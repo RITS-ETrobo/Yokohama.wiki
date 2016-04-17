@@ -10,6 +10,9 @@
 ## 用意するもの
 以下のセットアップイメージ
 * [Oracle VM VirtualBox](https://www.virtualbox.org/)(以降、VirtualBoxと記載する)
+  * [ライセンス](https://www.virtualbox.org/manual/ch01.html#intro-installing)
+    * 本体 : 商用利用可能(GPLv2)
+    * extension pack : [商用利用不可](http://d.hatena.ne.jp/replication/20110207/1297005506)(Personal Use and Evaluation License (PUEL))
 * [Ubuntu Server 14.04.4 LTS](http://www.ubuntu.com/download/server)(以降、Ubuntuと記載する)
 
 ## 手順
