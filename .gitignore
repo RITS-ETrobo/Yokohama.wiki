@@ -1,0 +1,97 @@
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+OBJ
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# for emacs:
+*~
+\#*
+.\#*
+
+# for vi:
+*.swp
+
+# for svn
+.svn
+
+# for ETrobo
+x86
+obj
+Debug
+UnitTest
+Release_RechargeableBattery
+*.pdb
+*.mdb
+
+# for Xamarin Studio
+*.userprefs
+bin/Release/*.xml
+
+# for Visual Studio
+*.suo
+UpgradeLog*.htm
+
+# for common
+*.bak
+
+# for Doxygen
+*.tmp
+~$$*.*
+*.~*
+
+# for Visual Studio Code
+Code
+
+# - 0.7.x
+.settings
+
+# 0.8.x -
+.vscode
+
+### OSX ###
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
