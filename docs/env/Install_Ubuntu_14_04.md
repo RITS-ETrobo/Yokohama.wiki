@@ -60,7 +60,6 @@
     * 参考資料 : [いつか見た惑星: プロキシ環境下でgitを使う](http://sushichop.blogspot.jp/2013/09/git.html)
   * 名前、メールアドレス
     * 参考資料 : [Git - 最初のGitの構成](https://git-scm.com/book/ja/v1/%E4%BD%BF%E3%81%84%E5%A7%8B%E3%82%81%E3%82%8B-%E6%9C%80%E5%88%9D%E3%81%AEGit%E3%81%AE%E6%A7%8B%E6%88%90)
-1. Git
 1. リポジトリをcloneする
   * `git clone https://github.com/RITS-ETrobo/Yokohama.git`
 1. 開発環境を構築する
