@@ -47,7 +47,7 @@
   * 参考資料 : [apt-getコマンドをProxy経由で使用する - hogehoge foobar Blog Style5](http://d.hatena.ne.jp/mrgoofy33/20100726/1280154695)
 1. wgetをProxy経由で使用できるように設定を変更する。
   * 参考資料 : [[Linux] wgetをプロキシ経由で実行する方法 - Qiita](http://qiita.com/nutti/items/4ed09d3d61ccad49069b)
-1. Ubuntu Server にデスクトップ環境をインストールする。
+1. Ubuntu Server にデスクトップ環境(Unity)をインストールする。
   * 参考資料 : [Ubuntu Server にデスクトップ環境をインストール : すぐに忘れちゃうので覚書](http://blog.livedoor.jp/suguniwasurechau/archives/31856172.html)
 1. Guest Additionsをインストールする
   * 参考資料 : [VirtualBox にインストールした Ubuntu の画面サイズ（解像度）を640×480以外に変更する方法 | mogi2fruitsどっとねっと](http://mogi2fruits.net/blog/os-software/windows/2389/)
@@ -55,6 +55,12 @@
 ### 2. 開発環境構築
 1. Gitをインストールする
   * 参考資料 : [[手順書]Ubuntu Server 14.04 LTSへのGit 2.7.4のインストール - Qiita](http://qiita.com/masanori1102/items/4d43d4a0c7211c3061ac)
+1. Gitの初期設定をおこなう
+  * プロキシ設定
+    * 参考資料 : [いつか見た惑星: プロキシ環境下でgitを使う](http://sushichop.blogspot.jp/2013/09/git.html)
+  * 名前、メールアドレス
+    * 参考資料 : [Git - 最初のGitの構成](https://git-scm.com/book/ja/v1/%E4%BD%BF%E3%81%84%E5%A7%8B%E3%82%81%E3%82%8B-%E6%9C%80%E5%88%9D%E3%81%AEGit%E3%81%AE%E6%A7%8B%E6%88%90)
+1. Git
 1. リポジトリをcloneする
   * `git clone https://github.com/RITS-ETrobo/Yokohama.git`
 1. 開発環境を構築する
