@@ -2,18 +2,18 @@
 1. はじめに
  1. [すすめかた](すすめかた)
     1. [レビュー](レビュー)
-        1. [プルリクエストとは](../../Common/wiki/%5B参考資料%5D品質確保)
+        1. [プルリクエストとは](../../Common/wiki/QualityAssurance)
     1. [役割](役割)
     1. [ユーザーストーリーとは?](What_is_UserStories)
  1. Git
     1. [Gitとは?](../../Common/wiki/How-about-Git)
-    1. [禁止事項 / 極力避けるべき事項](../../Common/wiki/!注意事項)
+    1. [禁止事項 / 極力避けるべき事項](../../Common/wiki/Notes)
  1. GitHub
     1. 運用ルール
-        1. [参考資料](../../Common/wiki/%5B参考資料%5DGitHub運用ルール)
+        1. [参考資料](../../Common/wiki/GitHub_operational_rules)
         1. [わたしたちのルール](%5Bルール%5DGitHub運用)
  1. ETロボコン
-    1. [競技規約](../../Common/wiki/%5B参考資料%5D競技規約)
+    1. [競技規約](../../Common/wiki/rules)
         1. [プラットフォーム改変](platform_modification)
  1. [議事録](MeetingMinutes)
  1. [報告書](Reports) 
@@ -24,7 +24,7 @@
         1. [倒立二輪振子](倒立二輪振子)
             1. [安定した倒立を実現する](バランスパラメータの決定)
     1. 参考資料
-        1. [アクセス方法](../../Common/wiki/%5B参考資料%5DEV3へのアクセス)
+        1. [アクセス方法](../../Common/wiki/Access_to_EV3)
  1. 開発環境
 1. 実践編
     1. EV3
