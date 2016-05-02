@@ -28,7 +28,7 @@
 [@masjinno](/masjinno)さんの土曜日の参加が難しくなりそう
 
 # 議事録
-基本はIssueに記録するが、打ち合わせで議事録に残すべき事を記載する
+(基本はIssueに記録するが、打ち合わせで議事録に残すべき事を記載する)
 
 # アクションアイテム
 * [全員 : @RITS-ETrobo/Yokohama](/orgs/RITS-ETrobo/teams/yokohama)
