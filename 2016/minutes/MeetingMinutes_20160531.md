@@ -6,8 +6,6 @@
 # 打ち合わせ
 ## 状況
 ### Iteration
-会議開催日と次のイテレーションへの参照を記載する
-
 * [今](../milestones/Iteration05(2016))
 * [次](../milestones/Iteration06(2016))
 
