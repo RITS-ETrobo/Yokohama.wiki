@@ -8,8 +8,8 @@
 ### Iteration
 会議開催日と次のイテレーションへの参照を記載する
 
-* [今](../milestones/Iteration05(2016)
-* [次](../milestones/Iteration06(2016)
+* [今](../milestones/Iteration05(2016))
+* [次](../milestones/Iteration06(2016))
 
 ### Branches
 [Network](../network)
