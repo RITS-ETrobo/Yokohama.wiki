@@ -56,29 +56,31 @@ drwxrwxr-x 3 masanori masanori 4.0K  8月 13 20:08 OBJ/
 ## Google TestによるUnitTestの実行
 テストの実行
 ```shell
-cd test
-clear ; rm -rf build/ ; mkdir build/ ; g++ -o unittestEV3 -DEV3_UNITTEST -I./test/ -I./test/hackEV/ -I./gtest/googletest/include/ -I../hrp2/sdk/workspace/hackEV/ -I../hrp2/sdk/workspace/hackEV/params/ -I../hrp2/sdk/workspace/hackEV/motors/ -I../hrp2/sdk/workspace/hackEV/sensors main.cpp test/hackEV/Test*.cpp ../hrp2/sdk/workspace/hackEV/SpeedCalculator.cpp -L./gtest/googletest/lib -lgtest -lpthread 1>build/build.log 2>&1 ; mv unittestEV3 build/ && ./build/unittestEV3 1>build/test.log 2>&1 && cat build/test.log
+./scripts/execute_unittest.sh
 ```
 
 テスト結果
 ```shell
 [==========] Running 2 tests from 1 test case.
 [----------] Global test environment set-up.
-[----------] 2 tests from TestSpeedCalculator
-[ RUN      ] TestSpeedCalculator.getSpeed
+[----------] 2 tests from TestEV3Position
+[ RUN      ] TestEV3Position.getSpeed
 speedAverage = 1000
-        recordAverage.currentTime = 10
-        recordAverage.distance = 10
-[       OK ] TestSpeedCalculator.getSpeed (0 ms)
-[ RUN      ] TestSpeedCalculator.removeExceededTimeItem
+        time = 10
+        distance = 10
+        direction = 1
+[       OK ] TestEV3Position.getSpeed (0 ms)
+[ RUN      ] TestEV3Position.removeExceededTimeItem
 speedAverage = 1000
-        recordAverage.currentTime = 100
-        recordAverage.distance = 100
+        time = 100
+        distance = 100
+        direction = 6
 speedAverage = 700
-        recordAverage.currentTime = 100
-        recordAverage.distance = 70
-[       OK ] TestSpeedCalculator.removeExceededTimeItem (0 ms)
-[----------] 2 tests from TestSpeedCalculator (0 ms total)
+        time = 100
+        distance = 70
+        direction = -6
+[       OK ] TestEV3Position.removeExceededTimeItem (0 ms)
+[----------] 2 tests from TestEV3Position (0 ms total)
 
 [----------] Global test environment tear-down
 [==========] 2 tests from 1 test case ran. (0 ms total)
