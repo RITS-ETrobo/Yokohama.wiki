@@ -64,7 +64,7 @@
   * `git clone https://github.com/RITS-ETrobo/Yokohama.git`
 1. 開発環境を構築する
   * 参考資料
-    * [Linuxでの環境構築方法（Ubuntu Linux）](http://dev.toppers.jp/trac_user/ev3pf/wiki/DevEnvLinux), [#395](../../issues/395)
+    * [Linuxでの環境構築方法（Ubuntu Linux）](http://dev.toppers.jp/trac_user/ev3pf/wiki/DevEnvLinux), [#395](../issues/395)
       * [FAQ](http://dev.toppers.jp/trac_user/ev3pf/wiki/FAQ#%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%B3%AA%E5%95%8F)も合わせて読む事
       * 背景 : https://answers.launchpad.net/gcc-arm-embedded/+question/279671
     * [ETロボコン　EV3開発環境構築ガイド](/ETrobocon/etroboEV3/wiki/)
