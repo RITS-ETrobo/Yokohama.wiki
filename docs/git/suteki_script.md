@@ -28,7 +28,7 @@ git fetch --prune origin && git checkout hackev/cpp/develop && git pull && clear
 
 ## makeしたら、ファイルと結果のディレクトリの一覧を表示する
 ```Shell
-clear ; ./scripts/createEnv_and_makeAll.sh && clear && date && echo  && echo hrp2/sdk/bin/app/hackEV/ && ll -h hrp2/sdk/bin/app/hackEV/ && echo  && echo hrp2/sdk/bin/img/hackEV/ && ll -h hrp2/sdk/bin/img/hackEV/ && vim hrp2/sdk/bin/img/hackEV/hackEV.img.log
+clear ; ./scripts/createEnv_and_makeAll.sh && clear && date && echo  && echo hrp2/sdk/bin/app/hackEV/ && ll -h hrp2/sdk/bin/app/hackEV/ && echo  && echo hrp2/sdk/bin/img/hackEV/ && ll -h hrp2/sdk/bin/img/hackEV/ && vim hrp2/sdk/bin/img/hackEV/hackEV.img.log +999
 ```
 
 ## 実行結果
