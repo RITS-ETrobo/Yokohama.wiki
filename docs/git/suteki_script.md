@@ -28,29 +28,33 @@ git fetch --prune origin && git checkout hackev/cpp/develop && git pull && clear
 
 ## makeしたら、ファイルと結果のディレクトリの一覧を表示する
 ```Shell
-clear ; ./scripts/createEnv_and_makeAll.sh && clear && date && echo  && echo hrp2/sdk/bin/app/hackEV/ && ll -h hrp2/sdk/bin/app/hackEV/ && echo  && echo hrp2/sdk/bin/img/hackEV/ && ll -h hrp2/sdk/bin/img/hackEV/ && vim hrp2/sdk/bin/img/hackEV/hackEV.img.log +999
+clear ; ./scripts/createEnv_and_makeAll.sh && clear && date && date -u && git status && echo  && echo hrp2/sdk/bin/app/hackEV/ && ll -h hrp2/sdk/bin/app/hackEV/ && echo  && echo hrp2/sdk/bin/img/hackEV/ && ll -h hrp2/sdk/bin/img/hackEV/ && vim hrp2/sdk/bin/img/hackEV/hackEV.img.log +999
 ```
 
 ## 実行結果
 ```Shell
-2016年  8月 13日 土曜日 20:08:46 JST
+2016年 10月  3日 月曜日 12:34:36 JST
+2016年 10月  3日 月曜日 03:34:36 UTC
+On branch issues/937
+Your branch is up-to-date with 'origin/issues/937'.
+nothing to commit, working tree clean
 
 hrp2/sdk/bin/app/hackEV/
-total 296K
-drwxrwxr-x 3 masanori masanori 4.0K  8月 13 20:08 ./
-drwxrwxr-x 3 masanori masanori 4.0K  8月 13 20:08 ../
--rwxrwxr-x 1 masanori masanori 266K  8月 13 20:08 hackEV.app*
--rw-rw-r-- 1 masanori masanori  14K  8月 13 20:08 hackEV.app.log
-drwxrwxr-x 2 masanori masanori 4.0K  8月 13 20:08 OBJ/
+total 840K
+drwxrwxr-x 3 masanori masanori 4.0K 10月  3 12:34 ./
+drwxrwxr-x 3 masanori masanori 4.0K 10月  3 12:34 ../
+-rwxrwxr-x 1 masanori masanori 823K 10月  3 12:34 hackEV.app*
+-rw-rw-r-- 1 masanori masanori 3.1K 10月  3 12:34 hackEV.app.log
+drwxrwxr-x 2 masanori masanori 4.0K 10月  3 12:34 OBJ/
 
 hrp2/sdk/bin/img/hackEV/
-total 3.4M
-drwxrwxr-x 3 masanori masanori 4.0K  8月 13 20:08 ./
-drwxrwxr-x 3 masanori masanori 4.0K  8月 13 20:08 ../
--rw-rw-r-- 1 masanori masanori  19K  8月 13 20:08 hackEV.img.log
--rwxrwxr-x 1 masanori masanori 2.7M  8月 13 20:08 hrp2*
-drwxrwxr-x 3 masanori masanori 4.0K  8月 13 20:08 OBJ/
--rwxrwxr-x 1 masanori masanori 718K  8月 13 20:08 uImage*
+total 4.5M
+drwxrwxr-x 3 masanori masanori  4.0K 10月  3 12:34 ./
+drwxrwxr-x 3 masanori masanori  4.0K 10月  3 12:34 ../
+-rw-rw-r-- 1 masanori masanori  7.4K 10月  3 12:34 hackEV.img.log
+-rwxrwxr-x 1 masanori masanori  3.6M 10月  3 12:34 hrp2*
+drwxrwxr-x 3 masanori masanori  4.0K 10月  3 12:34 OBJ/
+-rwxrwxr-x 1 masanori masanori 1002K 10月  3 12:34 uImage*
 ```
 
 ## Google TestによるUnitTestの実行
